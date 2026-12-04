@@ -1,0 +1,29 @@
+{
+  "time": {
+    "nome": "Equipe Demo",
+    "modalidade": "Counter-Strike 2",
+    "cidade": "São Paulo, SP",
+    "fundacao": 2020,
+    "aviso": "Time fictício usado para demonstração. Nenhum dado se refere a um time real."
+  },
+  "elenco": [
+    {"nick": "kairo", "nome": "Kairo Almeida", "funcao": "capitão (IGL)", "nacionalidade": "Brasil"},
+    {"nick": "vexa", "nome": "Vanessa Exaltação", "funcao": "AWPer", "nacionalidade": "Brasil"},
+    {"nick": "tonhao", "nome": "Antônio Ramos", "funcao": "entry fragger", "nacionalidade": "Brasil"},
+    {"nick": "lume", "nome": "Lucas Meireles", "funcao": "suporte", "nacionalidade": "Portugal"},
+    {"nick": "zaza", "nome": "Isadora Zanetti", "funcao": "lurker", "nacionalidade": "Brasil"}
+  ],
+  "partidas": [
+    {"data": "2026-11-20T18:00:00-03:00", "adversario": "Time Alfa", "campeonato": "Liga Demo", "resultado": "vitória 2-1"},
+    {"data": "2026-11-27T20:00:00-03:00", "adversario": "Time Beta", "campeonato": "Liga Demo", "resultado": "derrota 0-2"},
+    {"data": "2026-12-02T19:00:00-03:00", "adversario": "Time Gama", "campeonato": "Copa Exemplo", "resultado": "vitória 2-0"},
+    {"data": "2026-12-10T19:00:00-03:00", "adversario": "Time Delta", "campeonato": "Copa Exemplo", "resultado": null},
+    {"data": "2026-12-15T21:00:00-03:00", "adversario": "Time Épsilon", "campeonato": "Liga Demo", "resultado": null},
+    {"data": "2027-01-08T18:00:00-03:00", "adversario": "Time Zeta", "campeonato": "Liga Demo", "resultado": null}
+  ],
+  "curiosidades": [
+    "O nome do time veio de uma votação entre os primeiros 500 fãs.",
+    "A capitã reserva treina mira 40 minutos por dia antes de qualquer partida.",
+    "O mascote é um robô chamado Bit, desenhado por um fã."
+  ]
+}
